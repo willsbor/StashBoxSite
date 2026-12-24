@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>StashBox — 離線靈感圖庫 | Offline Visual Inspiration Library</title>
+    <meta name="description" content="StashBox 是一款專注於裝置端處理與個人 iCloud 備份的 iOS 離線靈感圖庫與視覺素材整理工具。">
+    <meta name="apple-itunes-app" content="app-id=6837296254">
+    <script>
+      try {
+        const q = new URLSearchParams(location.search).get("lang");
+        const s = q || localStorage.getItem("stashbox-site-language");
+        if (s === "en" || s === "zh") {
+          document.documentElement.dataset.lang = s;
+          document.documentElement.lang = s === "en" ? "en" : "zh-Hant";
+        }
+      } catch (_) {}
+    </script>
+    <link rel="stylesheet" href="./assets/site.css">
+    <script src="./assets/site.js" defer></script>
+  </head>
+  <body>
+    <div class="shell">
+      <header class="topbar">
+        <a class="brand" href="./">
+          <div class="brand-mark">SB</div>
+          <div class="brand-text">
+            <strong>StashBox</strong>
+            <span data-lang-block="zh">離線靈感圖庫</span>
+            <span data-lang-block="en">Offline Visual Inspiration Library</span>
+          </div>
+        </a>
+        <nav class="nav" aria-label="Main navigation">
+          <a href="./" aria-current="page" data-lang-block="zh">首頁</a>
+          <a href="./privacy/" data-lang-block="zh">隱私權政策</a>
+          <a href="./support/" data-lang-block="zh">支援與常見問題</a>
+          <a href="./" aria-current="page" data-lang-block="en">Home</a>
+          <a href="./privacy/?lang=en" data-lang-block="en">Privacy Policy</a>
+          <a href="./support/?lang=en" data-lang-block="en">Support</a>
+        </nav>
+        <div class="lang-toggle" role="group" aria-label="Language switch">
+          <button type="button" data-lang-switch="zh">中文</button>
+          <button type="button" data-lang-switch="en">English</button>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="eyebrow">iOS App · Privacy-by-Design</div>
+          <h1 data-lang-block="zh">把靈感圖、穿搭與設計素材收進專屬圖庫，不再弄亂系統相簿</h1>
+          <h1 data-lang-block="en">Organize visual inspiration separately from your camera roll</h1>
+          <p data-lang-block="zh">
+            StashBox 讓你在 iPhone 上快速收藏、裁切、標籤分類與檢索視覺靈感。所有圖片分析與整理都在你的裝置本機離線完成；升級 Pro 還可透過個人 iCloud 進行多裝置同步與換機還原。
+          </p>
+          <p data-lang-block="en">
+            StashBox helps you capture, crop, tag, and browse reference images and visual inspiration on iPhone without cluttering your system Photos library. Every image workflow runs 100% on-device, with optional personal iCloud multi-device sync for Pro users.
+          </p>
+          <div class="actions" data-lang-block="zh">
+            <a class="button primary" href="https://apps.apple.com/app/id6837296254">前往 App Store</a>
+            <a class="button secondary" href="./privacy/">隱私權政策</a>
+            <a class="button secondary" href="./support/">支援中心</a>
+          </div>
+          <div class="actions" data-lang-block="en">
+            <a class="button primary" href="https://apps.apple.com/app/id6837296254">View on App Store</a>
+            <a class="button secondary" href="./privacy/?lang=en">Privacy Policy</a>
+            <a class="button secondary" href="./support/?lang=en">Support</a>
+          </div>
+        </section>
+
+        <section class="grid">
+          <article class="card">
+            <h3 data-lang-block="zh">100% 裝置端處理</h3>
+            <h3 data-lang-block="en">100% On-Device Processing</h3>
+            <p data-lang-block="zh">
+              自動標籤、截圖智慧裁切、以圖找圖、相似重複圖整理與長按去背 PNG 全程在個人裝置執行，絕不上傳圖片至第三方伺服器。
+            </p>
+            <p data-lang-block="en">
+              Auto-tagging, smart screenshot cropping, visual similarity search, duplicate cleanup, and subject lifting all run offline on your device—no external image servers.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3 data-lang-block="zh">極速收圖與系統整合</h3>
+            <h3 data-lang-block="en">Fast Capture &amp; iOS Integration</h3>
+            <p data-lang-block="zh">
+              支援分享延伸功能（Share Extension）兩步驟收藏、控制中心一鍵存入剪貼簿圖片，並支援 Apple 捷徑自動輪換桌布。
+            </p>
+            <p data-lang-block="en">
+              Save images in two taps via the Share Extension, capture clipboard screenshots from Control Center, and automate wallpaper rotation with Apple Shortcuts.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3 data-lang-block="zh">個人 iCloud 雙向同步（Pro）</h3>
+            <h3 data-lang-block="en">Personal iCloud Sync (Pro)</h3>
+            <p data-lang-block="zh">
+              一次性買斷 StashBox Pro 即可永久移除廣告，並使用你自己的 Apple iCloud 私人資料庫進行跨裝置同步、換機還原與本機空間最佳化。
+            </p>
+            <p data-lang-block="en">
+              A single one-time Pro purchase removes all ads permanently and unlocks multi-device sync, restore, and local storage optimization via your personal Apple iCloud Private Database.
+            </p>
+          </article>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>© 2026 StashBox</span>
+        <span>
+          <a href="mailto:willsbormac@gmail.com">willsbormac@gmail.com</a>
+        </span>
+      </footer>
+    </div>
+  </body>
+</html>
