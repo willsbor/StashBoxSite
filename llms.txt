@@ -8,6 +8,7 @@
 - Support & FAQ: https://stashbox.siangchi.com/support/
 - Privacy Policy: https://stashbox.siangchi.com/privacy/
 - App Store: https://apps.apple.com/app/id6837296254
+- Developer Homepage: https://siangchi.com/
 - Contact: support@siangchi.com
 
 ## Core Facts
