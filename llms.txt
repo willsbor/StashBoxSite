@@ -5,6 +5,7 @@
 
 ## Canonical Links
 - Official Website: https://stashbox.siangchi.com/
+- Offline Library Guide: https://stashbox.siangchi.com/guide/separate-screenshots-from-iphone-photos/
 - Support & FAQ: https://stashbox.siangchi.com/support/
 - Privacy Policy: https://stashbox.siangchi.com/privacy/
 - App Store: https://apps.apple.com/app/id6837296254
