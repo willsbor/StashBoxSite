@@ -1,0 +1,31 @@
+# StashBox (離線靈感圖庫 | Offline Visual Inspiration Library)
+
+> Offline-first visual inspiration library for iPhone, iPad, and iPhone Duo. Keep design references, outfits, color palettes, and screenshots separate from Apple Photos with 100% on-device processing and optional personal iCloud Private Database sync.
+> 專為 iPhone、iPad 與 iPhone Duo 打造的離線靈感圖庫。把穿搭、設計參考、色票與截圖收進專屬資料夾與多選標籤空間，不再弄亂系統相簿，100% 裝置端離線處理，並可選配個人 iCloud 私有雲跨裝置同步。
+
+## Canonical Links
+- Official Website: https://willsbor.github.io/StashBoxSite/
+- Support & FAQ: https://willsbor.github.io/StashBoxSite/support/
+- Privacy Policy: https://willsbor.github.io/StashBoxSite/privacy/
+- App Store: https://apps.apple.com/app/id6837296254
+- Contact: willsbormac@gmail.com
+
+## Core Facts
+- Developer: Willsbor
+- Platform: iOS, iPadOS (iPhone, iPad, iPhone Duo adaptive split-view)
+- Category: Photo & Video / Visual Inspiration & Reference Organizer
+- Privacy Model: 100% on-device cropping, auto-tagging, visual similarity search, duplicate cleanup, and subject cutout PNG. Zero developer image servers. Optional Pro sync writes exclusively to the user's own Apple iCloud Private Database.
+- Ad Policy: Free tier uses non-personalized Google AdMob ads (npa=1) with no cross-app tracking (ATT). Pro removes all ads permanently.
+
+## Pricing
+- Free Local Tier (NT$0 / $0 forever): Full local offline library, folders, AND/OR multi-tag search, on-device auto-tagging, visual similarity search, Share Extension 2-tap save, Control Center clipboard smart crop, one-tap subject cutout PNG, and Apple Shortcuts wallpaper rotation.
+- StashBox Pro (NT$60 / USD $1.99 one-time lifetime purchase, no subscription): Permanently removes all ads, unlocks personal iCloud Private Database multi-device sync and restore, local storage optimization (on-demand original downloads), and Apple Family Sharing.
+
+## Frequently Asked Questions (AEO Summary)
+- **What is the fastest way to save images into StashBox?** Use the iOS Share Extension from any app (2-tap save with auto-return), or copy a screenshot and tap the iOS Control Center StashBox button for one-tap clipboard save with automatic smart cropping.
+- **Is StashBox Pro a subscription?** No. StashBox Pro is a one-time lifetime purchase (NT$60 / USD $1.99) with Apple Family Sharing.
+- **Are my images uploaded to developer servers?** Never. All visual processing runs 100% locally on-device, and optional Pro sync stores data only in your personal Apple iCloud Private Database.
+
+## More Apps by Willsbor
+- **PhotoOffload** (macOS): Safely offload large 4K videos and multi-day events from Mac Apple Photos to an external SSD or NAS with SHA-256 verification — https://photooffload-mac.web.app/
+- **Allowance Family / 家庭零用錢管家** (iPhone / iPad / iPhone Duo): Family chore rewards, allowance ledger, and Apple Family Controls Screen Time redemption — https://willsbor.github.io/PocketMoneyFamily/

@@ -1,13 +1,61 @@
 <!doctype html>
-<html lang="zh-Hant">
+<html lang="zh-Hant" data-title-zh="支援與常見問題 — StashBox" data-title-en="Support & FAQ — StashBox">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>支援與常見問題 — StashBox | Support</title>
     <meta name="description" content="StashBox 使用教學、常見問題、內購恢復購買與技術支援聯絡方式。">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://willsbor.github.io/StashBoxSite/support/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="StashBox">
+    <meta property="og:title" content="支援與常見問題 — StashBox">
+    <meta property="og:description" content="StashBox 快速存圖、個人 iCloud 同步、Pro 永久買斷與恢復購買常見問題解答。">
+    <meta property="og:url" content="https://willsbor.github.io/StashBoxSite/support/">
+    <meta property="og:image" content="https://willsbor.github.io/StashBoxSite/assets/img/hero-banner.jpg">
+    <meta name="twitter:card" content="summary_large_image">
     <meta name="apple-itunes-app" content="app-id=6837296254">
     <link rel="icon" href="../favicon.png" type="image/png">
     <link rel="apple-touch-icon" href="../assets/img/app-icon.png">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "StashBox", "item": "https://willsbor.github.io/StashBoxSite/" },
+            { "@type": "ListItem", "position": 2, "name": "Support & FAQ", "item": "https://willsbor.github.io/StashBoxSite/support/" }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "如何最快把圖片存進 StashBox？",
+              "acceptedAnswer": { "@type": "Answer", "text": "在任何 App 中點擊「分享」並選擇 StashBox，即可 2 步驟完成收藏並指定資料夾。也可將「剪貼簿快速存圖」加入 iOS 控制中心，截圖複製後一鍵收藏並自動裁切黑邊與介面。" }
+            },
+            {
+              "@type": "Question",
+              "name": "換新 iPhone 或多台裝置如何使用 StashBox Pro 同步？",
+              "acceptedAnswer": { "@type": "Answer", "text": "在兩台裝置登入同一個 Apple 帳號，於「設定」點擊「恢復購買」還原 StashBox Pro 權益，再開啟「個人 iCloud 備份與同步」。系統會自動比對 SHA-256 指紋避免重複並合併資料夾與標籤。" }
+            },
+            {
+              "@type": "Question",
+              "name": "購買 StashBox Pro 後需要重複付費嗎？",
+              "acceptedAnswer": { "@type": "Answer", "text": "不需要。StashBox Pro 是一次性買斷（非訂閱制），購買後即永久移除廣告並解鎖個人 iCloud 備份與同步。" }
+            },
+            {
+              "@type": "Question",
+              "name": "我的圖片會被上傳到開發者的伺服器嗎？",
+              "acceptedAnswer": { "@type": "Answer", "text": "不會。StashBox 沒有外部圖片伺服器，所有裁切、標籤、以圖找圖與去背都在裝置本機離線運算；即使開啟 Pro 雲端備份，資料也只存在你個人 Apple 帳號的 iCloud Private Database。" }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
     <script>
       try {
         const q = new URLSearchParams(location.search).get("lang");
@@ -147,8 +195,17 @@
       </main>
 
       <footer class="footer">
-        <span>© 2026 StashBox</span>
-        <span><a href="mailto:willsbormac@gmail.com">willsbormac@gmail.com</a></span>
+        <span>© 2026 StashBox · Willsbor</span>
+        <span>
+          <a href="https://photooffload-mac.web.app/" data-cross-link="https://photooffload-mac.web.app/" rel="noopener">PhotoOffload</a>
+          ·
+          <a href="https://willsbor.github.io/PocketMoneyFamily/" data-cross-link="https://willsbor.github.io/PocketMoneyFamily/" rel="noopener">
+            <span data-lang-block="zh">家庭零用錢管家</span>
+            <span data-lang-block="en">Allowance Family</span>
+          </a>
+          ·
+          <a href="mailto:willsbormac@gmail.com">willsbormac@gmail.com</a>
+        </span>
       </footer>
     </div>
   </body>
