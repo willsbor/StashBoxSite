@@ -1,27 +1,67 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://stashbox.siangchi.com/</loc>
+    <loc>https://stashbox.siangchi.com/zh-hant/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://stashbox.siangchi.com/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://stashbox.siangchi.com/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stashbox.siangchi.com/en/" />
     <lastmod>2026-12-26</lastmod>
-    <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://stashbox.siangchi.com/support/</loc>
+    <loc>https://stashbox.siangchi.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://stashbox.siangchi.com/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://stashbox.siangchi.com/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stashbox.siangchi.com/en/" />
     <lastmod>2026-12-26</lastmod>
-    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://stashbox.siangchi.com/zh-hant/support/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://stashbox.siangchi.com/zh-hant/support/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://stashbox.siangchi.com/en/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stashbox.siangchi.com/en/support/" />
+    <lastmod>2026-12-26</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://stashbox.siangchi.com/guide/separate-screenshots-from-iphone-photos/</loc>
+    <loc>https://stashbox.siangchi.com/en/support/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://stashbox.siangchi.com/zh-hant/support/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://stashbox.siangchi.com/en/support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stashbox.siangchi.com/en/support/" />
     <lastmod>2026-12-26</lastmod>
-    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://stashbox.siangchi.com/privacy/</loc>
+    <loc>https://stashbox.siangchi.com/zh-hant/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://stashbox.siangchi.com/zh-hant/privacy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://stashbox.siangchi.com/en/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stashbox.siangchi.com/en/privacy/" />
     <lastmod>2026-12-26</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://stashbox.siangchi.com/en/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://stashbox.siangchi.com/zh-hant/privacy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://stashbox.siangchi.com/en/privacy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stashbox.siangchi.com/en/privacy/" />
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://stashbox.siangchi.com/zh-hant/guide/separate-screenshots-from-iphone-photos/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://stashbox.siangchi.com/zh-hant/guide/separate-screenshots-from-iphone-photos/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://stashbox.siangchi.com/en/guide/separate-screenshots-from-iphone-photos/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stashbox.siangchi.com/en/guide/separate-screenshots-from-iphone-photos/" />
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://stashbox.siangchi.com/en/guide/separate-screenshots-from-iphone-photos/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://stashbox.siangchi.com/zh-hant/guide/separate-screenshots-from-iphone-photos/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://stashbox.siangchi.com/en/guide/separate-screenshots-from-iphone-photos/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://stashbox.siangchi.com/en/guide/separate-screenshots-from-iphone-photos/" />
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.9</priority>
   </url>
 </urlset>

@@ -1,0 +1,1440 @@
+<!doctype html>
+<html lang="zh-Hant" data-lang="zh">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>StashBox — 離線靈感圖庫 | Offline Visual Inspiration Library</title>
+    <meta name="description" content="StashBox 是一款專為 iPhone、iPad 與 iPhone Duo 打造的離線靈感圖庫。把穿搭、設計參考與截圖收進專屬空間，不再弄亂系統相簿。100% 裝置端處理，支援個人 iCloud 跨裝置同步。">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://stashbox.siangchi.com/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="StashBox">
+    <meta property="og:title" content="StashBox — 離線靈感圖庫 | Offline Visual Inspiration Library">
+    <meta property="og:description" content="把穿搭、設計參考、色票與截圖收進專屬空間，不再弄亂系統相簿。100% 裝置端離線處理，支援多選標籤、以圖找圖與個人 iCloud 同步。">
+    <meta property="og:url" content="https://stashbox.siangchi.com/">
+    <meta property="og:image" content="https://stashbox.siangchi.com/assets/img/hero-banner.jpg">
+    <meta property="og:image:alt" content="StashBox 離線靈感圖庫產品橫幅">
+    <meta property="og:locale" content="zh_TW">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="StashBox — Save inspiration fast. Keep Photos clean.">
+    <meta name="twitter:description" content="100% on-device offline visual inspiration library for iPhone, iPad, and iPhone Duo with AND/OR multi-tag search and personal iCloud sync.">
+    <meta name="twitter:image" content="https://stashbox.siangchi.com/assets/img/hero-banner.jpg">
+    <meta name="apple-itunes-app" content="app-id=6837296254">
+    <link rel="icon" href="./favicon.png" type="image/png">
+    <link rel="apple-touch-icon" href="./assets/img/app-icon.png">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://siangchi.com/#developer",
+          "name": "Willsbor",
+          "email": "mailto:support@siangchi.com",
+          "url": "https://siangchi.com/",
+          "sameAs": [
+            "https://siangchi.com/",
+            "https://stashbox.siangchi.com/",
+            "https://photooffload.siangchi.com/",
+            "https://pocketmoney.siangchi.com/"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://stashbox.siangchi.com/#website",
+          "url": "https://stashbox.siangchi.com/",
+          "name": "StashBox — 離線靈感圖庫",
+          "alternateName": "StashBox",
+          "inLanguage": ["zh-Hant", "en"],
+          "publisher": { "@id": "https://siangchi.com/#developer" }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "@id": "https://stashbox.siangchi.com/#app",
+          "name": "StashBox",
+          "alternateName": "StashBox 離線靈感圖庫",
+          "operatingSystem": "iOS, iPadOS",
+          "applicationCategory": "PhotographyApplication",
+          "url": "https://stashbox.siangchi.com/",
+          "downloadUrl": "https://apps.apple.com/app/id6837296254",
+          "installUrl": "https://apps.apple.com/app/id6837296254",
+          "image": "https://stashbox.siangchi.com/assets/img/app-icon.png",
+          "screenshot": [
+            "https://stashbox.siangchi.com/assets/img/hero-banner.jpg",
+            "https://stashbox.siangchi.com/assets/img/zh/01_gallery.jpg",
+            "https://stashbox.siangchi.com/assets/img/zh/02_tagfilter.jpg"
+          ],
+          "inLanguage": ["zh-Hant", "en"],
+          "description": "Offline visual inspiration library for iPhone, iPad, and iPhone Duo. Collect design references, outfits, palettes, and screenshots separate from Apple Photos with 100% on-device processing and optional personal iCloud Private Database sync.",
+          "featureList": [
+            "Dedicated offline visual library separate from Apple Photos",
+            "Multi-tag filtering (AND / OR) and on-device auto-tagging",
+            "On-device visual similarity search, duplicate cleanup, and subject cutout PNG",
+            "2-tap Share Extension and Control Center screenshot smart crop",
+            "Adaptive split-view layout for iPad and iPhone Duo",
+            "Optional one-time Pro upgrade with personal iCloud Private Database sync"
+          ],
+          "offers": [
+            {
+              "@type": "Offer",
+              "name": "Free Local Tier",
+              "price": "0",
+              "priceCurrency": "TWD",
+              "availability": "https://schema.org/InStock"
+            },
+            {
+              "@type": "Offer",
+              "name": "StashBox Pro (Lifetime)",
+              "price": "60",
+              "priceCurrency": "TWD",
+              "availability": "https://schema.org/InStock"
+            }
+          ],
+          "author": { "@id": "https://siangchi.com/#developer" }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://stashbox.siangchi.com/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "StashBox 會把我的圖片上傳到開發者的伺服器嗎？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "不會。StashBox 沒有外部圖片伺服器，裁切、自動標籤、以圖找圖與去背都在裝置本機離線完成；即使開啟 Pro 雲端同步，資料也只會儲存在個人 Apple 帳號的 iCloud Private Database。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is StashBox Pro a subscription or a one-time purchase?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "StashBox Pro is a one-time lifetime purchase (NT$60 / USD $1.99) with no subscription. It permanently removes all ads, unlocks personal iCloud sync across devices, and supports Apple Family Sharing."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "如何最快把截圖或網頁圖片存進 StashBox？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "在任何 App 點擊分享選單選擇 StashBox 即可 2 步驟存入；若是截圖「拷貝並刪除」，下拉 iOS 控制中心點一下 StashBox 按鈕即可一鍵存入並自動裁切黑邊與介面。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does StashBox track me across apps in the free tier?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. The free tier serves non-personalized Google AdMob ads (npa=1) without requesting cross-app tracking (ATT), and upgrading once to Pro removes all ads forever."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+    <script>
+      (function () {
+        try {
+          var q = new URLSearchParams(window.location.search).get("lang");
+          var s = localStorage.getItem("stashbox-site-language");
+          var lang = q || s;
+          if (!lang) {
+            lang = (navigator.language || "").toLowerCase().startsWith("en") ? "en" : "zh";
+          }
+          if (lang !== "zh" && lang !== "en") lang = "zh";
+          document.documentElement.dataset.lang = lang;
+          document.documentElement.lang = lang === "en" ? "en" : "zh-Hant";
+        } catch (_) {}
+      })();
+    </script>
+    <style>
+      :root {
+        --brand: #f43f5e;
+        --brand-strong: #e11d48;
+        --brand-hover: #be123c;
+        --brand-soft: rgba(244, 63, 94, 0.16);
+        --indigo: #6366f1;
+        --indigo-soft: rgba(99, 102, 241, 0.16);
+        --success: #22c55e;
+        --bg: #090a12;
+        --surface: #121420;
+        --surface-raised: #181b2a;
+        --border: rgba(255, 255, 255, 0.1);
+        --text: #f8fafc;
+        --text-muted: #a3a9bc;
+        --font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "PingFang TC", "Noto Sans TC", "Helvetica Neue", sans-serif;
+      }
+
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      html { scroll-behavior: smooth; }
+      body {
+        background: var(--bg);
+        color: var(--text);
+        font-family: var(--font);
+        line-height: 1.65;
+        overflow-x: hidden;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      html[data-lang="en"] [data-lang-block="zh"],
+      html:not([data-lang="en"]) [data-lang-block="en"] {
+        display: none !important;
+      }
+
+      img { display: block; width: 100%; height: auto; }
+      a { color: inherit; }
+
+      .container {
+        max-width: 1120px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+
+      /* Sticky Topbar */
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+        background: rgba(9, 10, 18, 0.84);
+        border-bottom: 1px solid var(--border);
+      }
+
+      .nav-container {
+        max-width: 1120px;
+        margin: 0 auto;
+        padding: 12px 20px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .logo {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        text-decoration: none;
+        font-weight: 700;
+        font-size: 1.05rem;
+        white-space: nowrap;
+      }
+
+      .logo img {
+        width: 30px;
+        height: 30px;
+        border-radius: 8px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+      }
+
+      .nav-actions {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+
+      nav {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 4px;
+      }
+
+      nav a {
+        color: var(--text-muted);
+        text-decoration: none;
+        font-size: 0.92rem;
+        padding: 8px 11px;
+        border-radius: 8px;
+        transition: color 0.2s, background-color 0.2s;
+        white-space: nowrap;
+      }
+
+      nav a:hover {
+        color: var(--text);
+        background: rgba(255, 255, 255, 0.06);
+      }
+
+      .lang-btn {
+        background: var(--surface-raised);
+        border: 1px solid var(--border);
+        color: var(--text);
+        font-family: inherit;
+        font-size: 0.86rem;
+        font-weight: 600;
+        padding: 8px 14px;
+        border-radius: 999px;
+        cursor: pointer;
+        transition: background-color 0.2s, border-color 0.2s;
+      }
+
+      .lang-btn:hover {
+        background: rgba(255, 255, 255, 0.14);
+        border-color: rgba(255, 255, 255, 0.24);
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 46px;
+        padding: 0 24px;
+        border-radius: 12px;
+        font-weight: 650;
+        font-size: 0.98rem;
+        text-decoration: none;
+        transition: background-color 0.2s, border-color 0.2s, transform 0.15s;
+        cursor: pointer;
+      }
+
+      .btn-sm {
+        min-height: 38px;
+        padding: 0 16px;
+        font-size: 0.88rem;
+        border-radius: 999px;
+      }
+
+      .btn-primary {
+        background: linear-gradient(135deg, var(--brand), var(--brand-strong));
+        color: #fff;
+        border: 1px solid rgba(255, 255, 255, 0.16);
+        box-shadow: 0 8px 24px rgba(225, 29, 72, 0.28);
+      }
+
+      .btn-primary:hover {
+        background: linear-gradient(135deg, var(--brand-strong), var(--brand-hover));
+        transform: translateY(-1px);
+      }
+
+      .btn-secondary {
+        background: var(--surface-raised);
+        color: var(--text);
+        border: 1px solid var(--border);
+      }
+
+      .btn-secondary:hover {
+        background: rgba(255, 255, 255, 0.11);
+        border-color: rgba(255, 255, 255, 0.24);
+      }
+
+      .eyebrow {
+        display: inline-block;
+        color: #fb7185;
+        font-size: 0.82rem;
+        font-weight: 700;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        margin-bottom: 12px;
+      }
+
+      /* Hero */
+      .hero {
+        padding: 64px 0 40px;
+        text-align: center;
+        position: relative;
+      }
+
+      .hero-inner {
+        max-width: 820px;
+        margin: 0 auto;
+      }
+
+      .hero-icon {
+        width: 96px;
+        height: 96px;
+        margin: 0 auto 24px;
+        border-radius: 22px;
+        box-shadow: 0 20px 44px rgba(0, 0, 0, 0.65), 0 0 40px var(--brand-soft);
+      }
+
+      .hero h1 {
+        font-size: clamp(2.1rem, 4.8vw, 3.5rem);
+        font-weight: 800;
+        line-height: 1.16;
+        letter-spacing: -0.025em;
+        margin-bottom: 16px;
+      }
+
+      .hero-copy {
+        max-width: 60ch;
+        margin: 0 auto 30px;
+        color: var(--text-muted);
+        font-size: clamp(1.02rem, 2vw, 1.2rem);
+      }
+
+      .cta-group {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        margin-bottom: 40px;
+      }
+
+      .hero-banner-wrap {
+        max-width: 1040px;
+        margin: 0 auto;
+        border-radius: 24px;
+        overflow: hidden;
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        box-shadow: 0 28px 70px rgba(0, 0, 0, 0.6), 0 0 80px rgba(99, 102, 241, 0.16);
+      }
+
+      /* Sections */
+      section { padding: 64px 0; }
+
+      .section-title {
+        text-align: center;
+        margin-bottom: 40px;
+      }
+
+      .section-title h2 {
+        font-size: clamp(1.6rem, 3vw, 2.35rem);
+        font-weight: 780;
+        line-height: 1.22;
+        margin-bottom: 10px;
+      }
+
+      .section-title p.lead {
+        max-width: 62ch;
+        margin: 0 auto;
+        color: var(--text-muted);
+        font-size: 1.02rem;
+      }
+
+      /* Before / 3-Step / After Transformation */
+      .transformation-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 18px;
+        align-items: stretch;
+      }
+
+      .state-card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 26px;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+
+      .state-label {
+        display: inline-flex;
+        align-self: flex-start;
+        padding: 4px 12px;
+        border-radius: 999px;
+        font-size: 0.78rem;
+        font-weight: 700;
+      }
+
+      .state-before .state-label {
+        background: rgba(245, 158, 11, 0.15);
+        color: #fbbf24;
+        border: 1px solid rgba(245, 158, 11, 0.35);
+      }
+
+      .state-after .state-label {
+        background: rgba(34, 197, 94, 0.15);
+        color: #4ade80;
+        border: 1px solid rgba(34, 197, 94, 0.35);
+      }
+
+      .state-card h3 { font-size: 1.22rem; font-weight: 720; line-height: 1.3; }
+      .state-card p { color: var(--text-muted); font-size: 0.95rem; }
+
+      .pill-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: auto;
+        padding-top: 8px;
+      }
+
+      .mini-pill {
+        font-size: 0.78rem;
+        font-weight: 600;
+        padding: 5px 10px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        color: var(--text-muted);
+      }
+
+      .mini-pill.accent {
+        background: var(--brand-soft);
+        border-color: rgba(244, 63, 94, 0.32);
+        color: #fda4af;
+      }
+
+      .three-step-flow {
+        list-style: none;
+        background: var(--surface-raised);
+        border: 1px solid rgba(244, 63, 94, 0.32);
+        border-radius: 20px;
+        padding: 26px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 20px;
+      }
+
+      .three-step-flow li {
+        display: flex;
+        align-items: flex-start;
+        gap: 14px;
+      }
+
+      .three-step-flow li span {
+        width: 30px;
+        height: 30px;
+        border-radius: 999px;
+        background: var(--brand-strong);
+        color: #fff;
+        font-size: 0.88rem;
+        font-weight: 750;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        margin-top: 2px;
+      }
+
+      .three-step-flow h3 { font-size: 1.02rem; font-weight: 720; margin-bottom: 3px; }
+      .three-step-flow p { font-size: 0.9rem; color: var(--text-muted); line-height: 1.5; }
+
+      /* Workflow Feature Rows */
+      .workflow-list {
+        display: flex;
+        flex-direction: column;
+        gap: 28px;
+      }
+
+      .workflow-step {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 24px;
+        padding: 32px;
+        display: grid;
+        grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+        gap: 36px;
+        align-items: center;
+      }
+
+      .workflow-step.is-reverse .workflow-copy { order: 2; }
+      .workflow-step.is-reverse .workflow-media { order: 1; }
+
+      .step-number {
+        display: inline-block;
+        color: #fb7185;
+        font-size: 0.82rem;
+        font-weight: 800;
+        letter-spacing: 0.08em;
+        margin-bottom: 10px;
+      }
+
+      .workflow-step h3 {
+        font-size: clamp(1.35rem, 2.4vw, 1.75rem);
+        font-weight: 760;
+        line-height: 1.26;
+        margin-bottom: 12px;
+      }
+
+      .workflow-step p {
+        color: var(--text-muted);
+        font-size: 0.98rem;
+        margin-bottom: 16px;
+      }
+
+      .workflow-bullets {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .workflow-bullets li {
+        position: relative;
+        padding-left: 22px;
+        color: var(--text);
+        font-size: 0.94rem;
+      }
+
+      .workflow-bullets li::before {
+        content: "✓";
+        position: absolute;
+        left: 0;
+        color: #fb7185;
+        font-weight: 800;
+      }
+
+      .phone-shot {
+        max-width: 310px;
+        margin: 0 auto;
+        border-radius: 24px;
+        overflow: hidden;
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        box-shadow: 0 22px 48px rgba(0, 0, 0, 0.55);
+      }
+
+      .dual-phone-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+      }
+
+      .dual-phone-grid .phone-shot { max-width: 100%; border-radius: 18px; }
+
+      .wide-shot {
+        border-radius: 20px;
+        overflow: hidden;
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        box-shadow: 0 22px 48px rgba(0, 0, 0, 0.55);
+      }
+
+      /* Privacy / Trust Grid */
+      .trust-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 18px;
+      }
+
+      .trust-card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 26px;
+      }
+
+      .trust-badge {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 42px;
+        height: 42px;
+        border-radius: 12px;
+        background: var(--indigo-soft);
+        color: #a5b4fc;
+        font-size: 1.25rem;
+        margin-bottom: 14px;
+      }
+
+      .trust-card h3 { font-size: 1.1rem; font-weight: 740; margin-bottom: 8px; }
+      .trust-card p { color: var(--text-muted); font-size: 0.94rem; }
+
+      /* Pricing Comparison */
+      .pricing-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+        max-width: 880px;
+        margin: 0 auto;
+      }
+
+      .plan-card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 22px;
+        padding: 30px;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+
+      .plan-card.is-pro {
+        background: linear-gradient(180deg, rgba(244, 63, 94, 0.10), rgba(18, 20, 32, 0.98) 45%);
+        border-color: rgba(244, 63, 94, 0.45);
+      }
+
+      .plan-price {
+        font-size: 2rem;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+      }
+
+      .plan-price small {
+        font-size: 0.9rem;
+        font-weight: 500;
+        color: var(--text-muted);
+      }
+
+      .plan-list {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        margin: 6px 0 10px;
+        color: var(--text-muted);
+        font-size: 0.94rem;
+      }
+
+      .plan-list li { padding-left: 22px; position: relative; }
+      .plan-list li::before {
+        content: "✓";
+        position: absolute;
+        left: 0;
+        color: #4ade80;
+        font-weight: 800;
+      }
+
+      /* Bottom CTA */
+      .bottom-cta {
+        background: linear-gradient(135deg, rgba(99, 102, 241, 0.16), rgba(244, 63, 94, 0.16));
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 26px;
+        padding: 48px 28px;
+        text-align: center;
+      }
+
+      .bottom-cta h2 {
+        font-size: clamp(1.5rem, 3vw, 2.2rem);
+        font-weight: 800;
+        margin-bottom: 12px;
+      }
+
+      .bottom-cta p {
+        color: var(--text-muted);
+        max-width: 56ch;
+        margin: 0 auto 24px;
+      }
+
+      /* Footer */
+      footer {
+        border-top: 1px solid var(--border);
+        padding: 32px 0 48px;
+        color: var(--text-muted);
+        font-size: 0.88rem;
+      }
+
+      .footer-inner {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 16px;
+      }
+
+      .footer-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 18px;
+      }
+
+      .footer-links a {
+        color: var(--text-muted);
+        text-decoration: none;
+      }
+
+      .footer-links a:hover { color: var(--text); text-decoration: underline; }
+
+      /* Quick FAQ & More Apps */
+      .faq-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+        max-width: 960px;
+        margin: 0 auto;
+      }
+
+      .faq-card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 18px;
+        padding: 24px;
+      }
+
+      .faq-card h3 {
+        font-size: 1.04rem;
+        font-weight: 720;
+        margin-bottom: 8px;
+        line-height: 1.4;
+      }
+
+      .faq-card p {
+        color: var(--text-muted);
+        font-size: 0.93rem;
+        line-height: 1.6;
+      }
+
+      .more-apps-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+        max-width: 960px;
+        margin: 0 auto;
+      }
+
+      .app-promo-card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 26px;
+        text-decoration: none;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        transition: border-color 0.2s, transform 0.15s, background-color 0.2s;
+      }
+
+      .app-promo-card:hover {
+        border-color: rgba(244, 63, 94, 0.45);
+        background: var(--surface-raised);
+        transform: translateY(-2px);
+      }
+
+      .app-promo-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+      }
+
+      .app-promo-title {
+        font-size: 1.14rem;
+        font-weight: 760;
+        color: var(--text);
+      }
+
+      .app-promo-platform {
+        font-size: 0.76rem;
+        font-weight: 700;
+        padding: 4px 10px;
+        border-radius: 999px;
+        background: var(--brand-soft);
+        color: #fda4af;
+        white-space: nowrap;
+      }
+
+      .app-promo-desc {
+        color: var(--text-muted);
+        font-size: 0.94rem;
+        line-height: 1.55;
+      }
+
+      .app-promo-cta {
+        color: #fb7185;
+        font-size: 0.9rem;
+        font-weight: 650;
+        margin-top: auto;
+      }
+
+      @media (max-width: 900px) {
+        .transformation-grid,
+        .workflow-step,
+        .trust-grid,
+        .pricing-grid,
+        .faq-grid,
+        .more-apps-grid {
+          grid-template-columns: 1fr;
+        }
+        .workflow-step.is-reverse .workflow-copy { order: 1; }
+        .workflow-step.is-reverse .workflow-media { order: 2; }
+        .workflow-step { padding: 24px; }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="nav-container">
+        <a class="logo" href="./">
+          <img src="./assets/img/app-icon.png" alt="StashBox App Icon">
+          <span>StashBox</span>
+        </a>
+        <div class="nav-actions">
+          <nav aria-label="Main navigation" data-lang-block="zh">
+            <a href="#why">為什麼需要</a>
+            <a href="#features">核心功能</a>
+            <a href="#privacy">隱私保證</a>
+            <a href="#pricing">方案</a>
+            <a href="./privacy/">隱私權政策</a>
+            <a href="./support/">支援</a>
+          </nav>
+          <nav aria-label="Main navigation" data-lang-block="en">
+            <a href="#why">Why StashBox</a>
+            <a href="#features">Features</a>
+            <a href="#privacy">Privacy</a>
+            <a href="#pricing">Pricing</a>
+            <a href="./privacy/?lang=en">Privacy Policy</a>
+            <a href="./support/?lang=en">Support</a>
+          </nav>
+          <button type="button" class="lang-btn" id="langToggle">English</button>
+          <span class="btn btn-primary btn-sm" aria-disabled="true" style="opacity: 0.72; cursor: not-allowed; pointer-events: none;">
+            <span data-lang-block="zh">App Store 審核中</span>
+            <span data-lang-block="en">In Review</span>
+          </span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero">
+        <div class="container">
+          <div class="hero-inner">
+            <img class="hero-icon" src="./assets/img/app-icon.png" alt="StashBox Icon">
+            <div class="eyebrow" data-lang-block="zh">iPhone · iPad · iPhone Duo · 100% 裝置端處理</div>
+            <div class="eyebrow" data-lang-block="en">iPhone · iPad · iPhone Duo · 100% On-Device</div>
+            <h1 data-lang-block="zh">靈感圖收得快，系統相簿不再亂</h1>
+            <h1 data-lang-block="en">Save inspiration fast. Keep Photos clean.</h1>
+            <p class="hero-copy" data-lang-block="zh">
+              StashBox 是專為 iPhone 與 iPad 打造的離線靈感圖庫。把設計參考、穿搭、色票與截圖收進專屬資料夾與多選標籤空間，所有整理與分析 100% 在個人裝置離線完成。
+            </p>
+            <p class="hero-copy" data-lang-block="en">
+              StashBox is an offline visual inspiration library for iPhone and iPad. Collect design references, outfits, palettes, and screenshots apart from your camera roll—with 100% on-device processing and optional personal iCloud sync.
+            </p>
+            <div class="cta-group">
+              <span class="btn btn-primary" aria-disabled="true" style="opacity: 0.72; cursor: not-allowed; pointer-events: none;">
+                <span data-lang-block="zh">App Store 第一版審核中・即將推出</span>
+                <span data-lang-block="en">v1.0 In App Store Review · Coming Soon</span>
+              </span>
+              <a class="btn btn-secondary" href="#features">
+                <span data-lang-block="zh">瀏覽完整功能</span>
+                <span data-lang-block="en">Explore Features</span>
+              </a>
+            </div>
+          </div>
+          <div class="hero-banner-wrap">
+            <img src="./assets/img/hero-banner.jpg" alt="StashBox Visual Inspiration Library Artwork">
+          </div>
+        </div>
+      </section>
+
+      <!-- Before / 3 Steps / After -->
+      <section id="why">
+        <div class="container">
+          <div class="section-title">
+            <div class="eyebrow" data-lang-block="zh">專為視覺收集者設計</div>
+            <div class="eyebrow" data-lang-block="en">Built for Visual Collectors</div>
+            <h2 data-lang-block="zh">把日常回憶留給系統相簿，把靈感素材交給 StashBox</h2>
+            <h2 data-lang-block="en">Memories stay in Photos. Visual references live in StashBox.</h2>
+          </div>
+
+          <div class="transformation-grid">
+            <article class="state-card state-before">
+              <span class="state-label" data-lang-block="zh">使用前</span>
+              <span class="state-label" data-lang-block="en">Before</span>
+              <h3 data-lang-block="zh">截圖、穿搭與設計素材把相簿塞得亂七八糟</h3>
+              <h3 data-lang-block="en">Screenshots and references bury your personal photos</h3>
+              <p data-lang-block="zh">
+                隨手存下的參考圖、截圖與生活照混在一起，想找上個月存的配色或構圖得滑過幾百張照片，截圖還帶著難看的黑邊與狀態列。
+              </p>
+              <p data-lang-block="en">
+                Saved inspiration, UI screenshots, and everyday memories pile up in one chaotic stream—hard to filter, cluttered with status bars, and impossible to rediscover later.
+              </p>
+              <div class="pill-list" data-lang-block="zh">
+                <span class="mini-pill">截圖雜亂</span>
+                <span class="mini-pill">找不到舊靈感</span>
+                <span class="mini-pill">相簿難分類</span>
+              </div>
+              <div class="pill-list" data-lang-block="en">
+                <span class="mini-pill">Cluttered camera roll</span>
+                <span class="mini-pill">Hard to search</span>
+                <span class="mini-pill">Uncropped screenshots</span>
+              </div>
+            </article>
+
+            <ol class="three-step-flow">
+              <li>
+                <span>1</span>
+                <div>
+                  <h3 data-lang-block="zh">極速收圖</h3>
+                  <h3 data-lang-block="en">Capture in 2 Taps</h3>
+                  <p data-lang-block="zh">透過分享選單或控制中心一鍵收藏，截圖自動去黑邊與多餘介面。</p>
+                  <p data-lang-block="en">Save from any app via Share Sheet or capture &amp; smart-crop screenshots from Control Center.</p>
+                </div>
+              </li>
+              <li>
+                <span>2</span>
+                <div>
+                  <h3 data-lang-block="zh">裝置端分類檢索</h3>
+                  <h3 data-lang-block="en">Organize On-Device</h3>
+                  <p data-lang-block="zh">資料夾、多選標籤（AND / OR）、自動標籤、以圖找圖與去背全在本機離線完成。</p>
+                  <p data-lang-block="en">Folders, AND / OR multi-tags, visual similarity search, duplicate cleanup, and cutout PNGs offline.</p>
+                </div>
+              </li>
+              <li>
+                <span>3</span>
+                <div>
+                  <h3 data-lang-block="zh">個人 iCloud 同步（選配）</h3>
+                  <h3 data-lang-block="en">Personal iCloud Sync</h3>
+                  <p data-lang-block="zh">升級 Pro 後透過自己的 Apple iCloud 私人資料庫跨裝置同步、換機還原與省空間。</p>
+                  <p data-lang-block="en">Optional Pro one-time unlock syncs across your devices via your personal Apple iCloud Private Database.</p>
+                </div>
+              </li>
+            </ol>
+
+            <article class="state-card state-after">
+              <span class="state-label" data-lang-block="zh">使用後</span>
+              <span class="state-label" data-lang-block="en">After</span>
+              <h3 data-lang-block="zh">清爽專注的個人離線靈感圖庫</h3>
+              <h3 data-lang-block="en">A calm, searchable offline visual library</h3>
+              <p data-lang-block="zh">
+                系統相簿回歸純粹的生活紀錄；所有設計、攝影、建築與穿搭靈感都在 StashBox 井然有序，支援多標籤秒找、自動輪換桌布與跨裝置無縫同步。
+              </p>
+              <p data-lang-block="en">
+                Your camera roll stays dedicated to personal memories while your visual moodboards stay neatly tagged, fast to browse, and ready for Shortcuts wallpaper rotation.
+              </p>
+              <div class="pill-list" data-lang-block="zh">
+                <span class="mini-pill accent">100% 離線處理</span>
+                <span class="mini-pill accent">多選標籤秒找</span>
+                <span class="mini-pill accent">個人 iCloud 備份</span>
+              </div>
+              <div class="pill-list" data-lang-block="en">
+                <span class="mini-pill accent">100% On-Device</span>
+                <span class="mini-pill accent">Multi-Tag Search</span>
+                <span class="mini-pill accent">Personal iCloud</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Real Workflow Features -->
+      <section id="features">
+        <div class="container">
+          <div class="section-title">
+            <div class="eyebrow" data-lang-block="zh">完整功能展示</div>
+            <div class="eyebrow" data-lang-block="en">Real App Experience</div>
+            <h2 data-lang-block="zh">從收圖、整理到再次找回靈感，每一步都為流暢而生</h2>
+            <h2 data-lang-block="en">Every workflow crafted for speed and clarity</h2>
+          </div>
+
+          <div class="workflow-list">
+            <!-- Step 01 -->
+            <article class="workflow-step">
+              <div class="workflow-copy">
+                <span class="step-number">FEATURE 01</span>
+                <h3 data-lang-block="zh">獨立離線靈感圖庫，徹底與系統相簿分流</h3>
+                <h3 data-lang-block="en">Dedicated offline library separate from Photos</h3>
+                <p data-lang-block="zh">
+                  依主題建立專屬資料夾（建築、風景、設計、穿搭、桌布輪播），支援整本系統相簿批次匯入或手動挑選，圖片獨立存放於 App 沙盒空間。
+                </p>
+                <p data-lang-block="en">
+                  Organize references into custom folders (Architecture, Landscape, Design, Wallpapers), batch-import entire Photos albums, and browse a crisp 3:4 grid built for high-FPS scrolling.
+                </p>
+                <ul class="workflow-bullets" data-lang-block="zh">
+                  <li>支援整本系統相簿高速匯入與自動去重</li>
+                  <li>可指定資料夾搭配 Apple 捷徑自動輪換鎖定畫面桌布</li>
+                  <li>可選 Face ID / 密碼保護，工作空間更安心</li>
+                </ul>
+                <ul class="workflow-bullets" data-lang-block="en">
+                  <li>Fast batch album import with automatic duplicate detection</li>
+                  <li>Connect chosen folders to Apple Shortcuts for auto wallpaper rotation</li>
+                  <li>Optional Face ID / passcode lock for peace of mind</li>
+                </ul>
+              </div>
+              <div class="workflow-media">
+                <div class="phone-shot">
+                  <img data-lang-block="zh" src="./assets/img/zh/01_gallery.jpg" alt="StashBox 離線靈感圖庫主畫面">
+                  <img data-lang-block="en" src="./assets/img/en/01_gallery.jpg" alt="StashBox Offline Visual Library">
+                </div>
+              </div>
+            </article>
+
+            <!-- Step 02 -->
+            <article class="workflow-step is-reverse">
+              <div class="workflow-copy">
+                <span class="step-number">FEATURE 02</span>
+                <h3 data-lang-block="zh">多選標籤篩選（AND / OR），千張圖庫一秒定位</h3>
+                <h3 data-lang-block="en">Multi-tag filtering (AND / OR) across thousands of images</h3>
+                <p data-lang-block="zh">
+                  同時點選多個標籤並自由切換「全部符合（AND）」或「符合任一（OR）」模式，搭配裝置端離線自動標籤與關鍵字搜尋，不再翻遍整個相簿。
+                </p>
+                <p data-lang-block="en">
+                  Combine multiple tags with instant AND / OR matching, backed by offline on-device auto-tagging and fast search so the exact reference surfaces immediately.
+                </p>
+                <ul class="workflow-bullets" data-lang-block="zh">
+                  <li>即時切換「全部符合」與「符合任一」多標籤條件</li>
+                  <li>匯入時自動於裝置端產生分類標籤，無需連網</li>
+                  <li>千張圖庫依然維持 O(1) 篩選與流暢滑動</li>
+                </ul>
+                <ul class="workflow-bullets" data-lang-block="en">
+                  <li>Instant toggle between Match All (AND) and Match Any (OR)</li>
+                  <li>Automatic on-device tagging on import—works completely offline</li>
+                  <li>Cached indexing keeps filtering instant even at 1,000+ images</li>
+                </ul>
+              </div>
+              <div class="workflow-media">
+                <div class="phone-shot">
+                  <img data-lang-block="zh" src="./assets/img/zh/02_tagfilter.jpg" alt="StashBox 多選標籤篩選">
+                  <img data-lang-block="en" src="./assets/img/en/02_tagfilter.jpg" alt="StashBox Multi-Tag Filtering">
+                </div>
+              </div>
+            </article>
+
+            <!-- Step 03 -->
+            <article class="workflow-step">
+              <div class="workflow-copy">
+                <span class="step-number">FEATURE 03</span>
+                <h3 data-lang-block="zh">全螢幕檢視、以圖找圖、智慧裁切與一鍵去背 PNG</h3>
+                <h3 data-lang-block="en">Visual similarity search, smart crop &amp; instant cutout PNG</h3>
+                <p data-lang-block="zh">
+                  左右滑動全螢幕流暢賞圖，隨時查看完整 EXIF 拍攝與檔案資訊，並可一鍵找出構圖或色調相近的圖片、清理重複圖，或長按主體直接輸出透明背景 PNG。
+                </p>
+                <p data-lang-block="en">
+                  Swipe smoothly across full-resolution references, inspect EXIF details, find visually similar shots, clean up near-duplicates, or lift any subject to a transparent PNG in one tap.
+                </p>
+                <ul class="workflow-bullets" data-lang-block="zh">
+                  <li>裝置端視覺相似檢索（以圖找圖）與重複圖清理</li>
+                  <li>長按圖片主體自動分離並匯出透明背景 PNG</li>
+                  <li>支援自由比例裁切，可選擇覆蓋原圖或另存副本</li>
+                </ul>
+                <ul class="workflow-bullets" data-lang-block="en">
+                  <li>On-device visual similarity search and duplicate cleanup</li>
+                  <li>Long-press subject lifting with one-tap transparent PNG export</li>
+                  <li>Flexible cropping with overwrite or save-as-copy options</li>
+                </ul>
+              </div>
+              <div class="workflow-media">
+                <div class="phone-shot">
+                  <img data-lang-block="zh" src="./assets/img/zh/03_viewer.jpg" alt="StashBox 裝置端視覺整理與檢視器">
+                  <img data-lang-block="en" src="./assets/img/en/03_viewer.jpg" alt="StashBox On-Device Visual Tools">
+                </div>
+              </div>
+            </article>
+
+            <!-- Step 04 -->
+            <article class="workflow-step is-reverse">
+              <div class="workflow-copy">
+                <span class="step-number">FEATURE 04</span>
+                <h3 data-lang-block="zh">極速收圖雙引擎：分享延伸兩步存 ＋ 控制中心智慧裁切</h3>
+                <h3 data-lang-block="en">Dual fast-capture engines: Share Sheet &amp; Control Center</h3>
+                <p data-lang-block="zh">
+                  看到喜歡的圖片不用先存進系統相簿再手動搬家！透過 iOS 分享選單 2 步驟直接收藏並自動返回；遇到無法分享的畫面，截圖「拷貝並刪除」後下拉控制中心一鍵存入，還會自動框出主視覺裁去黑邊與介面。
+                </p>
+                <p data-lang-block="en">
+                  Save directly from any app via the Share Extension with 2-second auto-return. When a page has no Share button, tap "Copy and Delete" on a screenshot and trigger Control Center—StashBox automatically frames out status bars and UI edges.
+                </p>
+                <ul class="workflow-bullets" data-lang-block="zh">
+                  <li>釘選至分享選單最愛列，2 秒存完自動返回原 App</li>
+                  <li>控制中心專屬按鈕：剪貼簿圖片一鍵存入、截圖自動偵測裁切框</li>
+                  <li>分享視窗支援即時隱藏預覽圖，公共場合收圖更自在</li>
+                </ul>
+                <ul class="workflow-bullets" data-lang-block="en">
+                  <li>Pin StashBox in the Share Sheet for 2-tap saving and auto-return</li>
+                  <li>Dedicated Control Center button for one-tap clipboard smart crop</li>
+                  <li>Quick preview visibility toggle right inside the Share Extension</li>
+                </ul>
+              </div>
+              <div class="workflow-media">
+                <div class="dual-phone-grid">
+                  <div class="phone-shot">
+                    <img data-lang-block="zh" src="./assets/img/zh/04_guide_share.jpg" alt="分享延伸兩步收藏">
+                    <img data-lang-block="en" src="./assets/img/en/04_guide_share.jpg" alt="2-Tap Share Sheet Capture">
+                  </div>
+                  <div class="phone-shot">
+                    <img data-lang-block="zh" src="./assets/img/zh/05_guide_cc.jpg" alt="控制中心剪貼簿智慧裁切">
+                    <img data-lang-block="en" src="./assets/img/en/05_guide_cc.jpg" alt="Control Center Smart Crop">
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Step 05 -->
+            <article class="workflow-step">
+              <div class="workflow-copy">
+                <span class="step-number">FEATURE 05</span>
+                <h3 data-lang-block="zh">為 iPad 與 iPhone Duo 深度最佳化的雙欄寬螢幕介面</h3>
+                <h3 data-lang-block="en">Adaptive split-view layout for iPad and iPhone Duo</h3>
+                <p data-lang-block="zh">
+                  在大螢幕與雙螢幕展開模式下，自動呈現 30% 精準側邊欄（資料夾＋熱門標籤多選）與 70% 滿版四欄靈感牆，讓檢視與歸類一次完成。
+                </p>
+                <p data-lang-block="en">
+                  On iPad and unfolded iPhone Duo displays, StashBox adapts into a crisp 30% sidebar (folders and multi-select tags) paired with a 70% four-column inspiration grid.
+                </p>
+                <ul class="workflow-bullets" data-lang-block="zh">
+                  <li>支援 iPhone Duo 折疊、展開與半折書本模式自適應排版</li>
+                  <li>iPad 與 iPhone 搭配 Pro iCloud 同步，隨時跨裝置接續整理</li>
+                </ul>
+                <ul class="workflow-bullets" data-lang-block="en">
+                  <li>Tailored layouts for iPhone Duo folded, unfolded, and book postures</li>
+                  <li>Seamless multi-device sync across iPhone and iPad with Pro iCloud</li>
+                </ul>
+              </div>
+              <div class="workflow-media">
+                <div class="wide-shot">
+                  <img data-lang-block="zh" src="./assets/img/zh/duo_gallery.jpg" alt="StashBox iPhone Duo 與大螢幕介面">
+                  <img data-lang-block="en" src="./assets/img/en/duo_gallery.jpg" alt="StashBox iPhone Duo and iPad layout">
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Privacy by Design -->
+      <section id="privacy">
+        <div class="container">
+          <div class="section-title">
+            <div class="eyebrow" data-lang-block="zh">隱私優先設計</div>
+            <div class="eyebrow" data-lang-block="en">Privacy by Design</div>
+            <h2 data-lang-block="zh">你的靈感只屬於你，資料處理全程透明安心</h2>
+            <h2 data-lang-block="en">Your visual library stays yours—transparent by design</h2>
+          </div>
+
+          <div class="trust-grid">
+            <article class="trust-card">
+              <div class="trust-badge" aria-hidden="true">📱</div>
+              <h3 data-lang-block="zh">100% 裝置端離線處理</h3>
+              <h3 data-lang-block="en">100% On-Device Processing</h3>
+              <p data-lang-block="zh">
+                截圖裁切、自動標籤、以圖找圖、重複清理與主體去背全都在你的裝置本機完成。StashBox 不營運任何外部圖片伺服器。
+              </p>
+              <p data-lang-block="en">
+                Cropping, auto-tagging, visual similarity search, duplicate cleanup, and subject lifting all run locally on your device. No external image servers—ever.
+              </p>
+            </article>
+
+            <article class="trust-card">
+              <div class="trust-badge" aria-hidden="true">☁️</div>
+              <h3 data-lang-block="zh">個人 iCloud 專屬雙向同步</h3>
+              <h3 data-lang-block="en">Personal iCloud Private Sync</h3>
+              <p data-lang-block="zh">
+                開啟 Pro 同步後，資料僅儲存於你本人的 Apple iCloud Private Database，搭配 SHA-256 雲端去重與不打架合併，開發者零存取權。
+              </p>
+              <p data-lang-block="en">
+                Pro sync writes exclusively to your personal Apple iCloud Private Database with SHA-256 deduplication and conflict-safe merging. The developer has zero access.
+              </p>
+            </article>
+
+            <article class="trust-card">
+              <div class="trust-badge" aria-hidden="true">🛡️</div>
+              <h3 data-lang-block="zh">非個人化廣告、無跨 App 追蹤</h3>
+              <h3 data-lang-block="en">Non-Personalized Ads, No Tracking</h3>
+              <p data-lang-block="zh">
+                免費版僅顯示 Google AdMob 非個人化廣告（npa=1），不要求跨 App 追蹤權限（ATT）；升級一次性買斷 Pro 即可永久移除所有廣告。
+              </p>
+              <p data-lang-block="en">
+                The free tier serves Google AdMob non-personalized ads (npa=1) without requesting cross-app tracking. Upgrade once to Pro to remove ads forever.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing -->
+      <section id="pricing">
+        <div class="container">
+          <div class="section-title">
+            <div class="eyebrow" data-lang-block="zh">簡單透明方案</div>
+            <div class="eyebrow" data-lang-block="en">Simple, Honest Pricing</div>
+            <h2 data-lang-block="zh">本機圖庫永久免費，Pro 一次性買斷無訂閱</h2>
+            <h2 data-lang-block="en">Free local library forever. One-time Pro upgrade—no subscription.</h2>
+          </div>
+
+          <div class="pricing-grid">
+            <article class="plan-card">
+              <h3 data-lang-block="zh">免費本機版</h3>
+              <h3 data-lang-block="en">Free Local Tier</h3>
+              <div class="plan-price">
+                <span data-lang-block="zh">NT$ 0 <small>永久免費使用</small></span>
+                <span data-lang-block="en">$0 <small>Free forever</small></span>
+              </div>
+              <ul class="plan-list" data-lang-block="zh">
+                <li>完整本機離線靈感圖庫與獨立資料夾</li>
+                <li>多選標籤（AND / OR）、自動標籤與以圖找圖</li>
+                <li>分享延伸兩步收藏與控制中心截圖智慧裁切</li>
+                <li>長按主體一鍵去背 PNG 與捷徑桌布輪換</li>
+                <li>含非個人化廣告（不進行跨 App 追蹤）</li>
+              </ul>
+              <ul class="plan-list" data-lang-block="en">
+                <li>Full local offline library and custom folders</li>
+                <li>Multi-tag filtering (AND / OR), auto-tagging &amp; visual search</li>
+                <li>Share Extension 2-tap save &amp; Control Center smart crop</li>
+                <li>One-tap subject cutout PNG &amp; Shortcuts wallpaper rotation</li>
+                <li>Supported by non-personalized ads (no cross-app tracking)</li>
+              </ul>
+            </article>
+
+            <article class="plan-card is-pro">
+              <h3 data-lang-block="zh">StashBox Pro（永久買斷）</h3>
+              <h3 data-lang-block="en">StashBox Pro (Lifetime)</h3>
+              <div class="plan-price">
+                <span data-lang-block="zh">NT$ 60 <small>/ USD $1.99 一次買斷</small></span>
+                <span data-lang-block="en">$1.99 <small>One-time purchase</small></span>
+              </div>
+              <ul class="plan-list" data-lang-block="zh">
+                <li>包含免費本機版所有功能</li>
+                <li>永久移除所有橫幅與插頁廣告</li>
+                <li>個人 iCloud Private Database 跨裝置雙向同步與換機還原</li>
+                <li>釋放手機原圖空間（保留縮圖、點開大圖按需下載）</li>
+                <li>支援 Apple 家人共享，與你的 Apple 帳號永久綁定</li>
+              </ul>
+              <ul class="plan-list" data-lang-block="en">
+                <li>Everything in the Free Local Tier</li>
+                <li>Permanently remove all banner and interstitial ads</li>
+                <li>Personal iCloud Private Database multi-device sync &amp; restore</li>
+                <li>Local storage optimization with on-demand original downloads</li>
+                <li>Includes Apple Family Sharing—pay once, keep forever</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bottom CTA -->
+      <section>
+        <div class="container">
+          <div class="bottom-cta">
+            <h2 data-lang-block="zh">現在就建立你的專屬離線靈感圖庫</h2>
+            <h2 data-lang-block="en">Build your calm, offline visual library today</h2>
+            <p data-lang-block="zh">
+              免費下載 StashBox，把系統相簿留給重要回憶，讓每一次靈感收集都乾淨俐落。
+            </p>
+            <p data-lang-block="en">
+              Download StashBox free on the App Store and keep your visual inspiration organized on-device.
+            </p>
+            <div class="cta-group" style="margin-bottom: 0;">
+              <span class="btn btn-primary" aria-disabled="true" style="opacity: 0.72; cursor: not-allowed; pointer-events: none;">
+                <span data-lang-block="zh">App Store 審核中・敬請期待</span>
+                <span data-lang-block="en">In App Store Review · Coming Soon</span>
+              </span>
+              <a class="btn btn-secondary" href="./support/">
+                <span data-lang-block="zh">查看使用教學與 FAQ</span>
+                <span data-lang-block="en">Support &amp; FAQ</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quick FAQ (AEO) -->
+      <section id="faq">
+        <div class="container">
+          <div class="section-title">
+            <div class="eyebrow" data-lang-block="zh">常見問題</div>
+            <div class="eyebrow" data-lang-block="en">Quick FAQ</div>
+            <h2 data-lang-block="zh">下載前最常問的 4 件事</h2>
+            <h2 data-lang-block="en">Common questions before you start</h2>
+          </div>
+          <div class="faq-grid">
+            <article class="faq-card">
+              <h3 data-lang-block="zh">圖片會被上傳到開發者的伺服器嗎？</h3>
+              <h3 data-lang-block="en">Are my images uploaded to developer servers?</h3>
+              <p data-lang-block="zh">不會。所有截圖裁切、自動標籤、以圖找圖與去背都在裝置本機離線完成；開啟 Pro 同步後，資料也僅存於你個人的 Apple iCloud Private Database。</p>
+              <p data-lang-block="en">Never. All cropping, auto-tagging, visual search, and subject cutouts run 100% on-device. Optional Pro sync writes only to your personal Apple iCloud Private Database.</p>
+            </article>
+            <article class="faq-card">
+              <h3 data-lang-block="zh">StashBox Pro 是訂閱制還是買斷制？</h3>
+              <h3 data-lang-block="en">Is StashBox Pro a subscription or one-time purchase?</h3>
+              <p data-lang-block="zh">一次性永久買斷（NT$ 60 / USD $1.99），無訂閱扣款，購買後永久移除廣告、解鎖個人 iCloud 跨裝置同步並支援 Apple 家人共享。</p>
+              <p data-lang-block="en">One-time lifetime purchase ($1.99 / NT$60) with no subscription. It removes all ads forever, unlocks personal iCloud sync, and includes Apple Family Sharing.</p>
+            </article>
+            <article class="faq-card">
+              <h3 data-lang-block="zh">最快把截圖或圖片收進 StashBox 的方式是什麼？</h3>
+              <h3 data-lang-block="en">What is the fastest way to save images or screenshots?</h3>
+              <p data-lang-block="zh">在任何 App 透過分享選單 2 步驟直存；若是截圖「拷貝並刪除」，下拉控制中心點一下 StashBox 按鈕即可存入並自動裁切黑邊與介面。</p>
+              <p data-lang-block="en">Save in 2 taps via the iOS Share Sheet from any app, or copy a screenshot and tap StashBox in Control Center to save and smart-crop UI edges automatically.</p>
+            </article>
+            <article class="faq-card">
+              <h3 data-lang-block="zh">免費版會跨 App 追蹤或限制本機功能嗎？</h3>
+              <h3 data-lang-block="en">Does the free tier track me or lock local features?</h3>
+              <p data-lang-block="zh">不會。免費版包含完整本機離線圖庫、多標籤、以圖找圖與去背，僅顯示非個人化廣告（npa=1），不要求跨 App 追蹤權限。</p>
+              <p data-lang-block="en">No. The free tier includes the full offline library, multi-tag search, visual search, and cutouts, supported only by non-personalized ads (npa=1) with no cross-app tracking.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- More Apps by Willsbor -->
+      <section aria-labelledby="more-apps-heading">
+        <div class="container">
+          <div class="section-title">
+            <div class="eyebrow" data-lang-block="zh">同一開發者的其他工具</div>
+            <div class="eyebrow" data-lang-block="en">More Apps by Willsbor</div>
+            <h2 id="more-apps-heading" data-lang-block="zh">同系列 Apple 生態隱私優先工具</h2>
+            <h2 data-lang-block="en">More privacy-first Apple ecosystem apps by Willsbor</h2>
+          </div>
+          <div class="more-apps-grid">
+            <a class="app-promo-card" href="https://photooffload.siangchi.com/" data-cross-link="https://photooffload.siangchi.com/" rel="noopener">
+              <div class="app-promo-head">
+                <span class="app-promo-title" data-lang-block="zh">PhotoOffload 相簿分流</span>
+                <span class="app-promo-title" data-lang-block="en">PhotoOffload</span>
+                <span class="app-promo-platform">macOS</span>
+              </div>
+              <p class="app-promo-desc" data-lang-block="zh">在 iPhone 用 StashBox 隔離靈感圖，在 Mac 則用 PhotoOffload 把大型 4K 影片與舊活動安全分流到外接 SSD 或 NAS，SHA-256 驗證後才決定是否移出相簿。</p>
+              <p class="app-promo-desc" data-lang-block="en">Pair StashBox on iPhone with PhotoOffload on Mac: safely offload large 4K videos and past events from Apple Photos to an external SSD or NAS with SHA-256 verification.</p>
+              <span class="app-promo-cta" data-lang-block="zh">探索 PhotoOffload →</span>
+              <span class="app-promo-cta" data-lang-block="en">Explore PhotoOffload →</span>
+            </a>
+            <a class="app-promo-card" href="https://pocketmoney.siangchi.com/" data-cross-link="https://pocketmoney.siangchi.com/" rel="noopener">
+              <div class="app-promo-head">
+                <span class="app-promo-title" data-lang-block="zh">家庭零用錢管家 · Allowance Family</span>
+                <span class="app-promo-title" data-lang-block="en">Allowance Family</span>
+                <span class="app-promo-platform">iPhone · iPad · Duo</span>
+              </div>
+              <p class="app-promo-desc" data-lang-block="zh">把家務獎勵、零用錢帳本與 Apple 螢幕時間兌換變成透明的親子約定，支援主畫面 Widget、iMessage 與 iPhone Duo 雙欄體驗。</p>
+              <p class="app-promo-desc" data-lang-block="en">Turn chores, allowance tracking, and Apple Family Controls Screen Time redemption into clear family agreements across iPhone, iPad, Widgets, and iMessage.</p>
+              <span class="app-promo-cta" data-lang-block="zh">探索家庭零用錢管家 →</span>
+              <span class="app-promo-cta" data-lang-block="en">Explore Allowance Family →</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-inner">
+        <span>© 2026 StashBox · Willsbor</span>
+        <div class="footer-links">
+          <a href="https://siangchi.com/" data-cross-link="https://siangchi.com/" rel="noopener">
+            <span data-lang-block="zh">更多 Willsbor 作品</span>
+            <span data-lang-block="en">All Willsbor Apps</span>
+          </a>
+          <a href="./privacy/" data-lang-block="zh">隱私權政策</a>
+          <a href="./support/" data-lang-block="zh">支援與常見問題</a>
+          <a href="./guide/separate-screenshots-from-iphone-photos/" data-lang-block="zh">靈感整理指南</a>
+          <a href="./privacy/?lang=en" data-lang-block="en">Privacy Policy</a>
+          <a href="./support/?lang=en" data-lang-block="en">Support &amp; FAQ</a>
+          <a href="./guide/separate-screenshots-from-iphone-photos/?lang=en" data-lang-block="en">Organizer Guide</a>
+          <a href="./llms.txt">llms.txt</a>
+          <a href="https://photooffload.siangchi.com/" data-cross-link="https://photooffload.siangchi.com/" rel="noopener">PhotoOffload</a>
+          <a href="https://pocketmoney.siangchi.com/" data-cross-link="https://pocketmoney.siangchi.com/" rel="noopener">
+            <span data-lang-block="zh">家庭零用錢管家</span>
+            <span data-lang-block="en">Allowance Family</span>
+          </a>
+          <a href="mailto:support@siangchi.com">support@siangchi.com</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var key = "stashbox-site-language";
+        var btn = document.getElementById("langToggle");
+        function syncLabel(lang) {
+          if (btn) btn.textContent = lang === "en" ? "中文" : "English";
+        }
+        function syncCrossLinks(lang) {
+          document.querySelectorAll("[data-cross-link]").forEach(function (link) {
+            var base = link.getAttribute("data-cross-link");
+            if (base) link.setAttribute("href", base + "?lang=" + lang);
+          });
+        }
+        function applyLang(lang) {
+          var next = lang === "en" ? "en" : "zh";
+          document.documentElement.dataset.lang = next;
+          document.documentElement.lang = next === "en" ? "en" : "zh-Hant";
+          document.title = next === "en"
+            ? "StashBox — Offline Visual Inspiration Library for iPhone & iPad"
+            : "StashBox — 離線靈感圖庫 | Offline Visual Inspiration Library";
+          syncLabel(next);
+          syncCrossLinks(next);
+          try { localStorage.setItem(key, next); } catch (_) {}
+        }
+        applyLang(document.documentElement.dataset.lang || "zh");
+        if (btn) {
+          btn.addEventListener("click", function () {
+            var cur = document.documentElement.dataset.lang === "en" ? "en" : "zh";
+            applyLang(cur === "en" ? "zh" : "en");
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>

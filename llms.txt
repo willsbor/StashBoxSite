@@ -4,12 +4,13 @@
 > 專為 iPhone、iPad 與 iPhone Duo 打造的離線靈感圖庫。把穿搭、設計參考、色票與截圖收進專屬資料夾與多選標籤空間，不再弄亂系統相簿，100% 裝置端離線處理，並可選配個人 iCloud 私有雲跨裝置同步。
 
 ## Canonical Links
-- Official Website: https://stashbox.siangchi.com/
-- Offline Library Guide: https://stashbox.siangchi.com/guide/separate-screenshots-from-iphone-photos/
-- Support & FAQ: https://stashbox.siangchi.com/support/
-- Privacy Policy: https://stashbox.siangchi.com/privacy/
+- Official Website (English): https://stashbox.siangchi.com/en/
+- Official Website (Traditional Chinese / 繁體中文): https://stashbox.siangchi.com/zh-hant/
+- Offline Library Guide: https://stashbox.siangchi.com/en/guide/separate-screenshots-from-iphone-photos/
+- Support & FAQ: https://stashbox.siangchi.com/en/support/
+- Privacy Policy: https://stashbox.siangchi.com/en/privacy/
 - App Store: https://apps.apple.com/app/id6837296254
-- Developer Homepage: https://siangchi.com/
+- Developer Homepage: https://siangchi.com/en/
 - Contact: support@siangchi.com
 
 ## Core Facts

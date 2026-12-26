@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-lang="zh" data-locale="zh-hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>如何把截圖、穿搭與設計靈感跟 iPhone 相簿分開管理 — StashBox 指南</title>
+  <meta name="description" content="實用教學：如何把大量截圖、穿搭與設計參考從 iPhone 系統相簿分離，建立 100% 離線、支援多標籤與以圖找圖的私人靈感庫。">
+  <link rel="canonical" href="https://stashbox.siangchi.com/zh-hant/guide/separate-screenshots-from-iphone-photos/">
+    <link rel="alternate" hreflang="zh-Hant" href="https://stashbox.siangchi.com/zh-hant/guide/separate-screenshots-from-iphone-photos/">
+    <link rel="alternate" hreflang="en" href="https://stashbox.siangchi.com/en/guide/separate-screenshots-from-iphone-photos/">
+    <link rel="alternate" hreflang="x-default" href="https://stashbox.siangchi.com/en/guide/separate-screenshots-from-iphone-photos/">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="如何把截圖、穿搭與設計靈感跟 iPhone 相簿分開管理 — StashBox 指南">
+  <meta property="og:description" content="把截圖、穿搭與設計參考從 iPhone 系統相簿分離，建立 100% 離線多標籤靈感圖庫的完整指南。">
+  <meta property="og:url" content="https://stashbox.siangchi.com/zh-hant/guide/separate-screenshots-from-iphone-photos/">
+  <meta property="og:image" content="https://stashbox.siangchi.com/assets/img/hero-banner.jpg">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Willsbor",
+          "item": "https://siangchi.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "StashBox",
+          "item": "https://stashbox.siangchi.com/zh-hant/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "離線靈感圖庫整理指南",
+          "item": "https://stashbox.siangchi.com/zh-hant/guide/separate-screenshots-from-iphone-photos/"
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "name": "How to Keep Screenshots and Design References Separate from iPhone Photos",
+      "description": "Use StashBox on iPhone and iPad to save screenshots and design inspiration into a 100% on-device offline library with multi-tag search and optional iCloud Private Database sync.",
+      "tool": [
+        {
+          "@type": "HowToTool",
+          "name": "StashBox for iOS & iPadOS"
+        }
+      ],
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Capture from any app in two taps",
+          "text": "Use the iOS Share Extension to send images straight to StashBox, or copy a screenshot and tap the iOS Control Center StashBox button for automatic smart cropping."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Organize with folders and AND/OR multi-tag filters",
+          "text": "Group references into dedicated folders and combine multiple tags with AND/OR filtering so you can retrieve exact visual references in seconds."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Search visually 100% offline",
+          "text": "Use on-device visual similarity search, auto-tagging, duplicate cleanup, and subject cutout PNG without uploading images to developer servers."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Optionally sync across your Apple devices via iCloud Private Database",
+          "text": "Upgrade with a one-time StashBox Pro purchase if you want personal iCloud Private Database sync across iPhone and iPad."
+        }
+      ],
+      "inLanguage": "zh-Hant"
+    }
+  ]
+}
+    </script>
+  
+  <style>
+    :root { --bg:#f8f7f4; --surface:#fff; --ink:#171717; --muted:#5c5b57; --line:rgba(23,23,23,.12); --accent:#1d4ed8; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang TC","Noto Sans TC",sans-serif; background:var(--bg); color:var(--ink); line-height:1.75; }
+    html[data-lang="zh"] .lang-en { display:none !important; }
+    html[data-lang="en"] .lang-zh { display:none !important; }
+    .wrap { max-width:780px; margin:0 auto; padding:28px 20px 64px; }
+    .topbar { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:28px; font-size:.9rem; color:var(--muted); }
+    .topbar a { color:var(--accent); text-decoration:none; font-weight:600; }
+    .lang-btn { border:1px solid var(--line); background:var(--surface); color:var(--ink); border-radius:999px; padding:5px 12px; cursor:pointer; font-size:.84rem; }
+    article { background:var(--surface); border:1px solid var(--line); border-radius:20px; padding:34px 28px; }
+    h1 { margin:0 0 12px; font-size:clamp(1.6rem,3.4vw,2.2rem); line-height:1.25; letter-spacing:-.02em; }
+    .lead { color:var(--muted); margin:0 0 26px; font-size:1.02rem; }
+    h2 { margin:28px 0 10px; font-size:1.22rem; }
+    ol, ul { padding-left:20px; margin:0 0 16px; }
+    li { margin-bottom:8px; }
+    .callout { background:#f1efe9; border-left:4px solid var(--accent); padding:14px 16px; border-radius:10px; margin:20px 0; font-size:.94rem; }
+    .cta-box { margin-top:32px; padding-top:22px; border-top:1px solid var(--line); display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
+    .btn { display:inline-block; padding:10px 18px; border-radius:999px; text-decoration:none; font-weight:600; font-size:.92rem; }
+    .btn-primary { background:#171717; color:#fff; }
+    .btn-secondary { border:1px solid var(--line); color:var(--ink); }
+  </style>
+    <meta property="og:locale" content="zh_TW">
+      <meta property="og:locale:alternate" content="en_US">
+      <meta property="og:image:alt" content="StashBox 截圖與設計靈感分離管理指南">
+      <meta name="twitter:title" content="如何把截圖、穿搭與設計靈感跟 iPhone 相簿分開管理">
+      <meta name="twitter:description" content="把截圖、穿搭與設計參考從 iPhone 系統相簿分離，建立 100% 離線靈感圖庫。">
+      <meta name="twitter:image" content="https://stashbox.siangchi.com/assets/img/hero-banner.jpg">
+  </head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div><a href="https://stashbox.siangchi.com/zh-hant/">← StashBox</a> · <a href="https://siangchi.com/zh-hant/">Willsbor</a></div>
+      <a id="langToggle" class="lang-btn" href="/en/guide/separate-screenshots-from-iphone-photos/" data-lang-link="en">English</a>
+    </div>
+    <article>
+      <h1 class="lang-zh">如何把截圖、穿搭與設計靈感跟 iPhone 相簿分開管理</h1>
+      
+
+      <p class="lead lang-zh">把生活回憶與設計參考、穿搭截圖全塞在 Apple Photos 裡，時間一久既難搜尋，又容易在瀏覽旅遊照片時被大量截圖洗版。透過獨立離線圖庫可以徹底分流。</p>
+      
+
+      <h2 class="lang-zh">四步驟建立專屬離線靈感空間（StashBox）</h2>
+      
+      <ol class="lang-zh">
+        <li><strong>兩下快速收圖</strong>：在任何 App 透過 iOS Share Extension 直接收進 StashBox，或複製截圖後點一下 iOS 控制中心的 StashBox 按鈕自動智慧裁切入庫。</li>
+        <li><strong>用資料夾＋AND / OR 多標籤篩選</strong>：同時依專案資料夾與多重標籤交集／聯集篩選（例如「UI」AND「深色模式」），幾秒內找到目標參考圖。</li>
+        <li><strong>100% 裝置端離線視覺工具</strong>：自動標籤、相似圖片搜尋、重複圖清理與一鍵主體去背 PNG 全數在手機本機運算，圖片不上傳開發者伺服器。</li>
+        <li><strong>依需求選配個人 iCloud 私有雲同步</strong>：需要跨 iPhone 與 iPad 同步時，可透過 StashBox Pro 單次買斷解鎖個人 iCloud 私有資料庫同步（非訂閱制）。</li>
+      </ol>
+      
+
+      <div class="callout lang-zh">
+        <strong>目前狀態：</strong>StashBox 第一版正於 App Store 審核中，即將正式開放下載。
+      </div>
+      
+
+      <div class="cta-box">
+        <a class="btn btn-primary" href="https://stashbox.siangchi.com/zh-hant/">
+          <span class="lang-zh">返回 StashBox 官網</span>
+          
+        </a>
+        <a class="btn btn-secondary" href="https://stashbox.siangchi.com/zh-hant/support/">
+          <span class="lang-zh">支援與常見問題</span>
+          
+        </a>
+      </div>
+    </article>
+  </div>
+  
+    <script src="/assets/site.js" defer></script>
+  </body>
+</html>

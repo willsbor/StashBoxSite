@@ -1,0 +1,147 @@
+{
+  "siteOrigin": "https://stashbox.siangchi.com",
+  "defaultLocale": "en",
+  "lastmod": "2026-12-26",
+  "storageKey": "stashbox_locale",
+  "legacyStorageKey": "stashbox-site-language",
+  "locales": [
+    {
+      "code": "zh-hant",
+      "short": "zh",
+      "htmlLang": "zh-Hant",
+      "hreflang": "zh-Hant",
+      "ogLocale": "zh_TW",
+      "ogLocaleAlternate": "en_US",
+      "switchTarget": "en",
+      "switchLabel": "English"
+    },
+    {
+      "code": "en",
+      "short": "en",
+      "htmlLang": "en",
+      "hreflang": "en",
+      "ogLocale": "en_US",
+      "ogLocaleAlternate": "zh_TW",
+      "switchTarget": "zh-hant",
+      "switchLabel": "繁體中文"
+    }
+  ],
+  "pages": [
+    {
+      "file": "index.html",
+      "route": "/",
+      "priority": "1.0",
+      "meta": {
+        "zh-hant": {
+          "title": "StashBox — 離線靈感圖庫 | 不弄亂系統相簿的私人視覺靈感空間",
+          "description": "StashBox 是一款專為 iPhone、iPad 與 iPhone Duo 打造的離線靈感圖庫。把穿搭、設計參考與截圖收進專屬空間，不再弄亂系統相簿。100% 裝置端處理，支援個人 iCloud 跨裝置同步。",
+          "ogTitle": "StashBox — 離線靈感圖庫",
+          "ogDescription": "把穿搭、設計參考、色票與截圖收進專屬空間，不再弄亂系統相簿。100% 裝置端離線處理，支援多選標籤、以圖找圖與個人 iCloud 同步。",
+          "ogImage": "https://stashbox.siangchi.com/assets/img/hero-banner.jpg",
+          "ogImageAlt": "StashBox 離線靈感圖庫產品橫幅",
+          "twitterTitle": "StashBox — 離線靈感圖庫",
+          "twitterDescription": "把穿搭、設計參考與截圖收進專屬空間，100% 裝置端離線處理，支援 AND/OR 多標籤篩選與個人 iCloud 同步。",
+          "twitterImage": "https://stashbox.siangchi.com/assets/img/hero-banner.jpg"
+        },
+        "en": {
+          "title": "StashBox — Offline Visual Inspiration Library for iPhone & iPad",
+          "description": "100% on-device offline visual inspiration library for iPhone, iPad, and iPhone Duo. Keep design references, outfits, and screenshots separate from Apple Photos with AND/OR multi-tag search and optional personal iCloud sync.",
+          "ogTitle": "StashBox — Save inspiration fast. Keep Photos clean.",
+          "ogDescription": "100% on-device offline visual inspiration library for iPhone, iPad, and iPhone Duo with AND/OR multi-tag search and personal iCloud sync.",
+          "ogImage": "https://stashbox.siangchi.com/assets/img/hero-banner.jpg",
+          "ogImageAlt": "StashBox offline visual inspiration library hero banner",
+          "twitterTitle": "StashBox — Save inspiration fast. Keep Photos clean.",
+          "twitterDescription": "100% on-device offline visual inspiration library for iPhone, iPad, and iPhone Duo with AND/OR multi-tag search and personal iCloud sync.",
+          "twitterImage": "https://stashbox.siangchi.com/assets/img/hero-banner.jpg"
+        }
+      }
+    },
+    {
+      "file": "support/index.html",
+      "route": "/support/",
+      "priority": "0.8",
+      "meta": {
+        "zh-hant": {
+          "title": "支援與常見問題 — StashBox 離線靈感圖庫",
+          "description": "StashBox 離線靈感圖庫常見問題、快速收藏方式、個人 iCloud 同步與客服聯絡資訊。",
+          "ogTitle": "支援與常見問題 — StashBox 離線靈感圖庫",
+          "ogDescription": "StashBox 常見問題、Share Extension 與控制中心快速收藏、iCloud 私有雲同步與支援管道。",
+          "ogImage": "https://stashbox.siangchi.com/assets/img/hero-banner.jpg",
+          "ogImageAlt": "StashBox 支援與常見問題",
+          "twitterTitle": "支援與常見問題 — StashBox 離線靈感圖庫",
+          "twitterDescription": "StashBox 常見問題、快速收藏、iCloud 私有雲同步與客服支援。",
+          "twitterImage": "https://stashbox.siangchi.com/assets/img/hero-banner.jpg"
+        },
+        "en": {
+          "title": "Support & FAQ — StashBox",
+          "description": "StashBox support, FAQ, Share Extension and Control Center quick save tips, personal iCloud Private Database sync, and contact details.",
+          "ogTitle": "Support & FAQ — StashBox",
+          "ogDescription": "StashBox support, FAQ, quick-save workflows, personal iCloud sync, and contact details.",
+          "ogImage": "https://stashbox.siangchi.com/assets/img/hero-banner.jpg",
+          "ogImageAlt": "StashBox Support and FAQ",
+          "twitterTitle": "Support & FAQ — StashBox",
+          "twitterDescription": "StashBox support, FAQ, quick-save workflows, and personal iCloud sync.",
+          "twitterImage": "https://stashbox.siangchi.com/assets/img/hero-banner.jpg"
+        }
+      }
+    },
+    {
+      "file": "privacy/index.html",
+      "route": "/privacy/",
+      "priority": "0.6",
+      "meta": {
+        "zh-hant": {
+          "title": "隱私權政策 — StashBox 離線靈感圖庫",
+          "description": "StashBox 隱私權政策：100% 裝置端離線處理，不上傳圖片至開發者伺服器，選配個人 iCloud 私有雲同步。",
+          "ogTitle": "隱私權政策 — StashBox 離線靈感圖庫",
+          "ogDescription": "100% 裝置端離線處理，不上傳圖片至開發者伺服器，選配個人 iCloud 私有雲同步。",
+          "ogImage": "https://stashbox.siangchi.com/assets/img/hero-banner.jpg",
+          "ogImageAlt": "StashBox 隱私權政策",
+          "twitterTitle": "隱私權政策 — StashBox 離線靈感圖庫",
+          "twitterDescription": "100% 裝置端離線處理，不上傳圖片至開發者伺服器。",
+          "twitterImage": "https://stashbox.siangchi.com/assets/img/hero-banner.jpg"
+        },
+        "en": {
+          "title": "Privacy Policy — StashBox",
+          "description": "StashBox Privacy Policy: 100% on-device offline processing with zero developer image servers and optional personal iCloud Private Database sync.",
+          "ogTitle": "Privacy Policy — StashBox",
+          "ogDescription": "100% on-device offline processing with zero developer image servers and optional personal iCloud Private Database sync.",
+          "ogImage": "https://stashbox.siangchi.com/assets/img/hero-banner.jpg",
+          "ogImageAlt": "StashBox Privacy Policy",
+          "twitterTitle": "Privacy Policy — StashBox",
+          "twitterDescription": "100% on-device offline processing with zero developer image servers.",
+          "twitterImage": "https://stashbox.siangchi.com/assets/img/hero-banner.jpg"
+        }
+      }
+    },
+    {
+      "file": "guide/separate-screenshots-from-iphone-photos/index.html",
+      "route": "/guide/separate-screenshots-from-iphone-photos/",
+      "priority": "0.9",
+      "meta": {
+        "zh-hant": {
+          "title": "如何把截圖、穿搭與設計靈感跟 iPhone 相簿分開管理 — StashBox 指南",
+          "description": "實用教學：如何把大量截圖、穿搭與設計參考從 iPhone 系統相簿分離，建立 100% 離線、支援多標籤與以圖找圖的私人靈感庫。",
+          "ogTitle": "如何把截圖、穿搭與設計靈感跟 iPhone 相簿分開管理 — StashBox 指南",
+          "ogDescription": "把截圖、穿搭與設計參考從 iPhone 系統相簿分離，建立 100% 離線多標籤靈感圖庫的完整指南。",
+          "ogImage": "https://stashbox.siangchi.com/assets/img/hero-banner.jpg",
+          "ogImageAlt": "StashBox 截圖與設計靈感分離管理指南",
+          "twitterTitle": "如何把截圖、穿搭與設計靈感跟 iPhone 相簿分開管理",
+          "twitterDescription": "把截圖、穿搭與設計參考從 iPhone 系統相簿分離，建立 100% 離線靈感圖庫。",
+          "twitterImage": "https://stashbox.siangchi.com/assets/img/hero-banner.jpg"
+        },
+        "en": {
+          "title": "How to Keep Screenshots, Outfits & Design References Separate from iPhone Photos — StashBox Guide",
+          "description": "Practical guide to separating screenshots, outfits, and design inspiration from Apple Photos using a 100% offline visual library with AND/OR tags.",
+          "ogTitle": "How to Keep Screenshots & Design References Separate from iPhone Photos",
+          "ogDescription": "Practical guide to separating screenshots, outfits, and design inspiration from Apple Photos using a 100% offline visual library.",
+          "ogImage": "https://stashbox.siangchi.com/assets/img/hero-banner.jpg",
+          "ogImageAlt": "Guide to separating screenshots from iPhone Photos",
+          "twitterTitle": "How to Keep Screenshots & Design References Separate from iPhone Photos",
+          "twitterDescription": "Separate screenshots, outfits, and design inspiration from Apple Photos with a 100% offline visual library.",
+          "twitterImage": "https://stashbox.siangchi.com/assets/img/hero-banner.jpg"
+        }
+      }
+    }
+  ]
+}

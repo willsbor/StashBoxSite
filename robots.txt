@@ -1,19 +1,31 @@
 User-agent: *
 Allow: /
+Disallow: /src/
+Disallow: /scripts/
 
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /src/
+Disallow: /scripts/
 
 User-agent: GPTBot
 Allow: /
+Disallow: /src/
+Disallow: /scripts/
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /src/
+Disallow: /scripts/
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /src/
+Disallow: /scripts/
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /src/
+Disallow: /scripts/
 
 Sitemap: https://stashbox.siangchi.com/sitemap.xml
