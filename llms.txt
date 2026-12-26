@@ -10,10 +10,11 @@
 - Support & FAQ: https://stashbox.siangchi.com/en/support/
 - Privacy Policy: https://stashbox.siangchi.com/en/privacy/
 - App Store: https://apps.apple.com/app/id6837296254
-- Developer Homepage: https://siangchi.com/en/
+- Developer Homepage (想起實驗室 / SiangChi Lab): https://siangchi.com/en/ (繁體中文: https://siangchi.com/zh-hant/)
 - Contact: support@siangchi.com
 
 ## Core Facts
+- Studio / Brand: 想起實驗室 (SiangChi Lab)
 - Developer: Willsbor
 - Platform: iOS, iPadOS (iPhone, iPad, iPhone Duo adaptive split-view)
 - Category: Photo & Video / Visual Inspiration & Reference Organizer
