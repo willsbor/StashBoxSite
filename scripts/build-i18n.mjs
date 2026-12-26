@@ -393,8 +393,10 @@ function buildPage(page, localeObj, { isLegacyCompat = false } = {}) {
   if (isLegacyCompat) {
     html = html.replace("</head>", `    ${buildRootRedirectScript(page.route)}\n  </head>`);
   }
-  if (!html.includes("/assets/site.js")) {
-    html = html.replace("</body>", `    <script src="/assets/site.js" defer></script>\n  </body>`);
+  if (html.includes('src="/assets/site.js"')) {
+    html = html.replaceAll('src="/assets/site.js"', 'src="/assets/site.js?v=2"');
+  } else if (!html.includes("/assets/site.js")) {
+    html = html.replace("</body>", `    <script src="/assets/site.js?v=2" defer></script>\n  </body>`);
   }
 
   return html;
